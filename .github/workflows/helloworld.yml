@@ -8,5 +8,5 @@ jobs:
   hello_world:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout code
+      - name: Print hello world
         run: echo "Hello, World!"
